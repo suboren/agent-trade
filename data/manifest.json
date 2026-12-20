@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-20T03:32:53.340227+00:00",
+  "source_blob": "1d33742a5875f57d41ed2b1a94daa4d7655296ca",
+  "source_bytes": 1602653,
+  "source_lines": 5053,
+  "datasets": {
+    "ohlcv": {
+      "calls": 1568,
+      "raw": 25606,
+      "duplicates": 124,
+      "symbols": 123,
+      "unique_rows": 25482,
+      "latest_period_counts": {
+        "2026-12-18": 123
+      },
+      "fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "unit": "TWD/share; legacy volume in lots per README; verify source"
+    },
+    "f": {
+      "calls": 514,
+      "raw": 4251,
+      "duplicates": 420,
+      "conflicts": 1,
+      "symbols": 123,
+      "unique_rows": 3831,
+      "latest_period_counts": {
+        "2026-12-18": 123
+      },
+      "fields": [
+        "foreign_net",
+        "trust_net",
+        "dealer_net"
+      ],
+      "unit": "legacy lots; verify original source"
+    },
+    "m": {
+      "calls": 1013,
+      "raw": 2979,
+      "symbols": 123,
+      "unique_rows": 2979,
+      "latest_period_counts": {
+        "2026-12-17": 123
+      },
+      "fields": [
+        "margin_balance",
+        "short_balance"
+      ],
+      "unit": "legacy lots; verify original source"
+    },
+    "rv": {
+      "calls": 281,
+      "raw": 3884,
+      "duplicates": 1055,
+      "symbols": 123,
+      "unique_rows": 2829,
+      "latest_period_counts": {
+        "2026-11": 123
+      },
+      "fields": [
+        "revenue"
+      ],
+      "unit": "TWD 100 million per README"
+    },
+    "eps": {
+      "calls": 61,
+      "raw": 374,
+      "duplicates": 6,
+      "symbols": 60,
+      "unique_rows": 368,
+      "latest_period_counts": {
+        "2026Q2": 8,
+        "2026Q3": 52
+      },
+      "fields": [
+        "eps"
+      ],
+      "unit": "TWD/share (quarterly)"
+    }
+  },
+  "symbol_count": 123,
+  "conflict_count": 1,
+  "rejected_rows": 0,
+  "publish_approved": false,
+  "stage_status": "review_required",
+  "limitations": [
+    "Legacy snapshot; not live data",
+    "Per-row original source and release timestamp unknown",
+    "Only H/S extracted; original D/GM/HEAT/FUND/STK2/F86/NEWS remain embedded",
+    "Calendar gap and corporate-action checks pending"
+  ]
+}

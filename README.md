@@ -50,3 +50,11 @@
 ## 月營收追蹤補齊（2026-12-17）
 
 月營收追蹤頁由 66 檔擴充為市值前 120 大等 123 檔（原 66 檔含 3 檔非前 120 大，保留）：123 檔全數補齊 2025/01～2026/11 共 23 個月月營收序列（原缺 57 檔、其餘檔補齊早期月份，累計年增可計算）。來源：公開資訊觀測站逐月彙總（mopsov t21sc03，上市 sii／上櫃 otc／第一上市公司 KY 分類檔），單位億元；與既有序列交叉核對無差異。2026/11 已全數公布（123/123）。工具：tools/fetch_rev120.py、tools/build_rev120.py（快取 .cache 不進版控）。
+
+## VNext-0 增量升級（分支 vnext-0）
+
+- 模擬帳本：交易筆數達 1,500 筆時停止新增並提示，不再自動刪除最舊紀錄；本機儲存失敗會顯示提示。
+- 模擬頁新增「備份模擬交易帳本（本機）」按鈕，下載 localStorage 中的帳本 JSON。
+- 總覽頁新增「資料品質 / 快照版本」對話框（讀取 `data/manifest.json`、`data/conflicts.json`）。
+- 資訊頁新增「Agent Reach 市場情報」對話框（讀取 `data/intel.json`）；GitHub Pages 無法執行 Agent Reach，目前顯示「尚未執行擷取」。
+- 產生與測試工具在 `tools/agent-trade-upgrade/`（`agent_trade_stage.py`、`test_upgrade.py` 等）。`data/manifest.json` 對應 index.html blob `1d33742a`，之後更新行情資料需重跑產生器，否則資料品質頁顯示的是舊版本統計。

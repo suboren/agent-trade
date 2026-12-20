@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "2330",
+    "kind": "f",
+    "period": "2026-11-12",
+    "old_values": [
+      -3955.0,
+      108.0,
+      -510.0
+    ],
+    "new_values": [
+      -3955.0,
+      120.0,
+      -510.0
+    ],
+    "policy": "legacy last-write retained for parity; review required"
+  }
+]
